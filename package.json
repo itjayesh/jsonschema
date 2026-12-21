@@ -37,6 +37,6 @@
   "description": "A fast and easy to use JSON Schema validator",
   "scripts": {
     "stryker": "stryker run",
-    "test": "./node_modules/.bin/mocha -R spec"
+    "test": "mocha -R spec"
   }
 }
