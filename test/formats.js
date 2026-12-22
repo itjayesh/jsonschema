@@ -296,7 +296,7 @@ describe('Formats', function () {
     });
 
     it('should fail numeric input that fails validation', function() {
-      this.validator.validate(NaN, {'type': 'number', 'format': 'float'}).valid.should.be.false;
+      this.validator.validate(Number.NaN, {'type': 'number', 'format': 'float'}).valid.should.be.false;
     });
 
     describe('assigned to validator instances', function() {
