@@ -158,7 +158,7 @@ describe('Formats', function () {
     });
 
     it('should validate https://www.google.com/search', function () {
-      this.validator.validate("http://www.google.com/search", {'type': 'string', 'format': 'uri'}).valid.should.be.true;
+      this.validator.validate("https://www.google.com/search", {'type': 'string', 'format': 'uri'}).valid.should.be.true;
     });
 
     it('should not validate relative URIs', function () {
