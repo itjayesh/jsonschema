@@ -11,7 +11,7 @@ function preValidateProperty(object, key, schema, options, ctx) {
   if (schema.type && validator.attributes.type.call(validator, value, schema, options, ctx.makeChild(schema, key))) {
     // If the type is "number" but the instance is not a number, cast it
     if(schema.type==='number' && typeof value!=='number'){
-      object[key] = parseFloat(value);
+      object[key] = Number.parseFloat(value);
       return;
     }
     // If the type is "string" but the instance is not a string, cast it
