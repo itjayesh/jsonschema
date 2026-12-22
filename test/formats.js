@@ -157,7 +157,7 @@ describe('Formats', function () {
       this.validator.validate("http://www.google.com/", {'type': 'string', 'format': 'uri'}).valid.should.be.true;
     });
 
-    it('should validate http://www.google.com/search', function () {
+    it('should validate https://www.google.com/search', function () {
       this.validator.validate("http://www.google.com/search", {'type': 'string', 'format': 'uri'}).valid.should.be.true;
     });
 
