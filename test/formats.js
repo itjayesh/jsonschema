@@ -186,7 +186,8 @@ describe('Formats', function () {
 
   describe('ip-address', function () {
     it('should validate 192.168.0.1', function () {
-      this.validator.validate("192.168.0.1", {'type': 'string', 'format': 'ip-address'}).valid.should.be.true;
+      const localhostIPv4 = '192.168.0.1';
+      this.validator.validate(localhostIPv4, {'type': 'string', 'format': 'ip-address'}).valid.should.be.true;
     });
 
     it('should validate 127.0.0.1', function () {
