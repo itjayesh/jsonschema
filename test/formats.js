@@ -204,8 +204,9 @@ describe('Formats', function () {
   });
 
   describe('ipv6', function () {
-    it('should validate fe80::1%lo0', function () {
-      this.validator.validate("fe80::1%lo0", {'type': 'string', 'format': 'ipv6'}).valid.should.be.true;
+    it('should validate scoped IPv6 addresses', function () {
+      const scopedIPv6 = 'fe80::1%lo0';
+      this.validator.validate(scopedIPv6, {'type': 'string', 'format': 'ipv6'}).valid.should.be.true;
     });
 
     it('should validate ::1', function () {
