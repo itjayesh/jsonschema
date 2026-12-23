@@ -25,7 +25,7 @@ describe('Attributes', function () {
       });
 
       it('should not validate NaN', function () {
-        return this.validator.validate(NaN, {'type': 'number'}).valid.should.be.false;
+        return this.validator.validate(Number.NaN, {'type': 'number'}).valid.should.be.false;
       });
 
       it('should not validate Infinity', function () {
